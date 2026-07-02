@@ -115,7 +115,7 @@ def load_data():
           f"fy={camera_intrinsics['fy']}, cx={camera_intrinsics['cx']}, cy={camera_intrinsics['cy']}")
 
     print("Loading video...")
-    cap = cv2.VideoCapture('lunch.mp4')
+    cap = cv2.VideoCapture('input/lunch.mp4')
     if not cap.isOpened():
         raise ValueError("Cannot open video file")
 

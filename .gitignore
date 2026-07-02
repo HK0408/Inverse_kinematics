@@ -1,0 +1,16 @@
+# Ignore video inputs and outputs
+input/
+output/
+
+# Ignore Python cache and environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
